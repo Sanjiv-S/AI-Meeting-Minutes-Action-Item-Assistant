@@ -1,0 +1,263 @@
+2026-12-28 17:26:05,392 | INFO | __main__ | Application started successfully
+2026-12-28 17:26:05,392 | WARNING | __main__ | Unknown speaker detected
+2026-12-28 17:26:05,392 | ERROR | __main__ | Audio processing failed
+2026-12-28 17:26:05,392 | CRITICAL | __main__ | Model initialization failed
+2026-12-28 19:03:00,790 | INFO | utils.filehandler | Saved temporary recording for meeting 47e75448791d4f5c9df7ecfce3f62e51
+2026-12-28 19:03:00,792 | INFO | services.audio_processing | Audio file validation successful
+2026-12-28 19:03:00,792 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-28 19:03:00,854 | ERROR | services.audio_processing | Audio processing failed
+Traceback (most recent call last):
+  File "D:\Sanjiv_2390\Generative AI\meeting_intelligence\services\audio_processing.py", line 48, in load_audio
+    audio = whisperx.load_audio(
+            ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sanjiv_2390\Generative AI\meeting_intelligence\.venv\Lib\site-packages\whisperx\__init__.py", line 26, in load_audio
+    return audio.load_audio(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sanjiv_2390\Generative AI\meeting_intelligence\.venv\Lib\site-packages\whisperx\audio.py", line 61, in load_audio
+    out = subprocess.run(cmd, capture_output=True, check=True).stdout
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+2026-12-28 19:12:35,100 | INFO | utils.filehandler | Saved temporary recording for meeting 2257109e77d24ce8a42b9577c94ff28a
+2026-12-28 19:12:35,103 | INFO | services.audio_processing | Audio file validation successful
+2026-12-28 19:12:35,104 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-28 19:12:35,962 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-28 19:33:51,467 | INFO | utils.filehandler | Saved temporary recording for meeting a10488cf6782409e96e91df30be5cbf3
+2026-12-28 19:33:51,470 | INFO | services.pipeline | Audio Loading started
+2026-12-28 19:33:51,631 | INFO | services.audio_processing | Audio file validation successful
+2026-12-28 19:33:51,633 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-28 19:33:52,175 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-28 19:33:52,176 | INFO | services.pipeline | Audio Loading completed in 0.54 seconds
+2026-12-28 19:33:52,177 | INFO | services.pipeline | Waiting for models
+2026-12-28 19:33:52,178 | INFO | services.pipeline | Speech Recognition started
+2026-12-28 19:33:52,179 | INFO | services.model_loader | Loading transcription model...
+2026-12-28 19:33:57,849 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-28 19:35:59,653 | INFO | services.pipeline | Speech Recognition completed in 127.47 seconds
+2026-12-28 19:35:59,654 | INFO | services.pipeline | Word Alignment started
+2026-12-28 19:35:59,655 | INFO | services.model_loader | Loading alignment model...
+2026-12-28 19:36:01,948 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-28 19:38:51,451 | INFO | services.pipeline | Word Alignment completed in 171.79 seconds
+2026-12-28 19:38:51,451 | INFO | services.pipeline | Speaker Diarization started
+2026-12-28 19:38:51,452 | INFO | services.model_loader | Loading diarization model...
+2026-12-28 19:38:51,453 | ERROR | services.model_loader | Failed to load diarization model
+2026-12-28 19:38:51,454 | ERROR | services.pipeline | Speaker Diarization failed (AttributeError)
+2026-12-28 19:38:51,454 | ERROR | __main__ | Performing speaker diarization failed (AttributeError)
+2026-12-28 19:44:52,931 | INFO | services.model_loader | Loading diarization model...
+2026-12-28 19:44:56,890 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-28 19:46:10,988 | INFO | utils.filehandler | Saved temporary recording for meeting 31427e00db1d4350b083f5c29bdded6a
+2026-12-28 19:46:10,990 | INFO | services.pipeline | Audio Loading started
+2026-12-28 19:46:11,101 | INFO | services.audio_processing | Audio file validation successful
+2026-12-28 19:46:11,103 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-28 19:46:11,690 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-28 19:46:11,692 | INFO | services.pipeline | Audio Loading completed in 0.59 seconds
+2026-12-28 19:46:11,693 | INFO | services.pipeline | Waiting for models
+2026-12-28 19:46:11,694 | INFO | services.pipeline | Speech Recognition started
+2026-12-28 19:46:11,696 | INFO | services.model_loader | Loading transcription model...
+2026-12-28 19:46:16,798 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-28 19:48:22,394 | INFO | services.pipeline | Speech Recognition completed in 130.70 seconds
+2026-12-28 19:48:22,394 | INFO | services.pipeline | Word Alignment started
+2026-12-28 19:48:22,396 | INFO | services.model_loader | Loading alignment model...
+2026-12-28 19:48:23,869 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-28 19:51:01,302 | INFO | services.pipeline | Word Alignment completed in 158.91 seconds
+2026-12-28 19:51:01,303 | INFO | services.pipeline | Speaker Diarization started
+2026-12-28 19:51:01,304 | INFO | services.model_loader | Loading diarization model...
+2026-12-28 19:51:04,076 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-28 20:10:55,224 | INFO | services.pipeline | Speaker Diarization completed in 1193.92 seconds
+2026-12-28 20:10:55,224 | INFO | services.pipeline | Speaker Assignment started
+2026-12-28 20:10:55,262 | INFO | services.pipeline | Speaker Assignment completed in 0.04 seconds
+2026-12-28 20:10:55,262 | INFO | services.pipeline | Transcript Processing started
+2026-12-28 20:10:55,390 | INFO | services.pipeline | Transcript Processing completed in 0.13 seconds
+2026-12-28 20:10:55,391 | INFO | services.pipeline | Meeting processing completed in 1484.40 seconds
+2026-12-29 09:52:27,853 | INFO | utils.filehandler | Saved temporary recording for meeting 688d6ed115e24b6597b149386ae12965
+2026-12-29 09:52:27,853 | INFO | services.pipeline | Audio Loading started
+2026-12-29 09:52:28,017 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 09:52:28,017 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 09:52:28,760 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-29 09:52:28,770 | INFO | services.pipeline | Audio Loading completed in 0.75 seconds
+2026-12-29 09:52:28,773 | INFO | services.pipeline | Waiting for models
+2026-12-29 09:52:28,775 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 09:52:28,775 | INFO | services.model_loader | Loading transcription model...
+2026-12-29 09:52:34,265 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-29 09:54:37,073 | INFO | services.pipeline | Speech Recognition completed in 128.30 seconds
+2026-12-29 09:54:37,076 | INFO | services.pipeline | Word Alignment started
+2026-12-29 09:54:37,078 | INFO | services.model_loader | Loading alignment model...
+2026-12-29 09:54:39,388 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-29 09:57:23,928 | INFO | services.pipeline | Word Alignment completed in 166.85 seconds
+2026-12-29 09:57:23,930 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 09:57:23,930 | INFO | services.model_loader | Loading diarization model...
+2026-12-29 09:57:26,231 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-29 10:20:17,954 | INFO | services.pipeline | Speaker Diarization completed in 1374.03 seconds
+2026-12-29 10:20:17,954 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 10:20:18,016 | INFO | services.pipeline | Speaker Assignment completed in 0.06 seconds
+2026-12-29 10:20:18,016 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 10:20:18,201 | INFO | services.pipeline | Transcript Processing completed in 0.17 seconds
+2026-12-29 10:20:18,203 | INFO | services.pipeline | Meeting processing completed in 1670.35 seconds
+2026-12-29 11:21:26,149 | INFO | services.mom_email | MoM generation started
+2026-12-29 11:21:26,149 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 11:21:26,149 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 11:22:08,547 | INFO | services.mom_email | MoM generated successfully in 42.40 seconds
+2026-12-29 11:25:38,421 | INFO | utils.filehandler | Saved temporary recording for meeting ac9ab5eb16d04e72bf87031038c8094b
+2026-12-29 11:25:38,421 | INFO | services.pipeline | Audio Loading started
+2026-12-29 11:25:38,423 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 11:25:38,429 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 11:25:38,949 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-29 11:25:38,949 | INFO | services.pipeline | Audio Loading completed in 0.52 seconds
+2026-12-29 11:25:38,951 | INFO | services.pipeline | Waiting for models
+2026-12-29 11:25:38,952 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 11:27:27,328 | INFO | services.pipeline | Speech Recognition completed in 108.37 seconds
+2026-12-29 11:27:27,328 | INFO | services.pipeline | Word Alignment started
+2026-12-29 11:29:49,353 | INFO | services.pipeline | Word Alignment completed in 142.04 seconds
+2026-12-29 11:29:49,353 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 11:50:08,208 | INFO | services.pipeline | Speaker Diarization completed in 1218.84 seconds
+2026-12-29 11:50:08,208 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 11:50:08,246 | INFO | services.pipeline | Speaker Assignment completed in 0.04 seconds
+2026-12-29 11:50:08,246 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 11:50:08,366 | INFO | services.pipeline | Transcript Processing completed in 0.12 seconds
+2026-12-29 11:50:08,367 | INFO | services.pipeline | Meeting processing completed in 1469.95 seconds
+2026-12-29 11:50:08,435 | INFO | services.mom_email | MoM generation started
+2026-12-29 11:50:08,435 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 11:50:08,437 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 11:50:12,043 | INFO | services.mom_email | MoM generated successfully in 3.61 seconds
+2026-12-29 12:18:59,165 | INFO | utils.filehandler | Saved temporary recording for meeting c98d25d40a3943158849d56d2fce89b1
+2026-12-29 12:18:59,172 | INFO | services.pipeline | Audio Loading started
+2026-12-29 12:18:59,172 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 12:18:59,177 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 12:18:59,841 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1402.21 seconds
+2026-12-29 12:18:59,843 | INFO | services.pipeline | Audio Loading completed in 0.67 seconds
+2026-12-29 12:18:59,843 | INFO | services.pipeline | Waiting for models
+2026-12-29 12:18:59,846 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 12:18:59,849 | INFO | services.model_loader | Loading transcription model...
+2026-12-29 12:19:02,216 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-29 12:21:39,004 | INFO | services.pipeline | Speech Recognition completed in 159.16 seconds
+2026-12-29 12:21:39,008 | INFO | services.pipeline | Word Alignment started
+2026-12-29 12:21:39,008 | INFO | services.model_loader | Loading alignment model...
+2026-12-29 12:21:40,694 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-29 12:25:15,094 | INFO | services.pipeline | Word Alignment completed in 216.09 seconds
+2026-12-29 12:25:15,094 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 12:25:15,094 | INFO | services.model_loader | Loading diarization model...
+2026-12-29 12:25:15,104 | INFO | services.model_loader | Downloading model.int8.onnx
+2026-12-29 12:25:18,034 | INFO | services.model_loader | Downloading nemo_en_titanet_small.onnx
+2026-12-29 12:25:26,549 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-29 12:29:25,848 | INFO | services.pipeline | Speaker Diarization completed in 250.75 seconds
+2026-12-29 12:29:25,848 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 12:29:25,916 | INFO | services.pipeline | Speaker Assignment completed in 0.07 seconds
+2026-12-29 12:29:25,916 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 12:29:26,099 | INFO | services.pipeline | Transcript Processing completed in 0.18 seconds
+2026-12-29 12:29:26,099 | INFO | services.pipeline | Meeting processing completed in 626.94 seconds
+2026-12-29 12:29:26,214 | INFO | services.mom_email | MoM generation started
+2026-12-29 12:29:26,214 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 12:29:26,214 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 12:29:30,785 | INFO | services.mom_email | MoM generated successfully in 4.58 seconds
+2026-12-29 12:52:36,284 | INFO | utils.filehandler | Saved temporary recording for meeting 7238ec5775dd4c95a390567ec6fd0bda
+2026-12-29 12:52:36,284 | INFO | services.pipeline | Audio Loading started
+2026-12-29 12:52:36,296 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 12:52:36,300 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 12:52:36,903 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-29 12:52:36,904 | INFO | services.pipeline | Audio Loading completed in 0.61 seconds
+2026-12-29 12:52:36,904 | INFO | services.pipeline | Waiting for models
+2026-12-29 12:52:36,904 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 12:54:17,319 | INFO | services.pipeline | Speech Recognition completed in 100.41 seconds
+2026-12-29 12:54:17,319 | INFO | services.pipeline | Word Alignment started
+2026-12-29 12:56:41,780 | INFO | services.pipeline | Word Alignment completed in 144.46 seconds
+2026-12-29 12:56:41,780 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 13:00:00,462 | INFO | services.pipeline | Speaker Diarization completed in 198.69 seconds
+2026-12-29 13:00:00,462 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 13:00:00,553 | INFO | services.pipeline | Speaker Assignment completed in 0.08 seconds
+2026-12-29 13:00:00,553 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 13:00:00,734 | INFO | services.pipeline | Transcript Processing completed in 0.18 seconds
+2026-12-29 13:00:00,736 | INFO | services.pipeline | Meeting processing completed in 444.44 seconds
+2026-12-29 13:00:00,868 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:00:00,869 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 13:00:00,871 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 13:00:05,348 | INFO | services.mom_email | MoM generated successfully in 4.48 seconds
+2026-12-29 13:02:43,941 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:02:43,942 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 13:02:43,943 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 13:02:48,523 | INFO | services.mom_email | MoM generated successfully in 4.59 seconds
+2026-12-29 13:21:38,614 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:21:38,615 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 13:21:38,616 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 13:21:43,904 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:21:43,904 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 13:23:29,525 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:23:29,526 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 13:23:29,527 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 13:23:32,198 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:23:32,213 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 13:26:23,147 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:26:23,147 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:26:23,147 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 13:26:31,235 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:26:31,238 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:26:31,239 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 13:26:46,388 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:26:46,388 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:26:46,388 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 13:26:48,660 | INFO | services.mom_email | MoM generation started
+2026-12-29 13:26:48,660 | WARNING | services.mom_email | MoM validation or generation failed
+2026-12-29 13:26:48,669 | ERROR | __main__ | MoM generation failed (ValueError)
+2026-12-29 14:07:06,174 | INFO | utils.filehandler | Saved temporary recording for meeting f9504c172aaf469580ed4d40c3face44
+2026-12-29 14:07:06,175 | INFO | services.pipeline | Audio Loading started
+2026-12-29 14:07:06,279 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 14:07:06,280 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 14:07:06,994 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-29 14:07:06,995 | INFO | services.pipeline | Audio Loading completed in 0.72 seconds
+2026-12-29 14:07:06,995 | INFO | services.pipeline | Waiting for models
+2026-12-29 14:07:06,996 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 14:07:06,999 | INFO | services.model_loader | Loading transcription model...
+2026-12-29 14:07:11,399 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-29 14:08:47,920 | INFO | services.pipeline | Speech Recognition completed in 100.92 seconds
+2026-12-29 14:08:47,920 | INFO | services.pipeline | Word Alignment started
+2026-12-29 14:08:47,920 | INFO | services.model_loader | Loading alignment model...
+2026-12-29 14:08:49,631 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-29 14:11:28,601 | INFO | services.pipeline | Word Alignment completed in 160.68 seconds
+2026-12-29 14:11:28,601 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 14:11:28,603 | INFO | services.model_loader | Loading diarization model...
+2026-12-29 14:11:29,131 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-29 14:15:30,785 | INFO | services.pipeline | Speaker Diarization completed in 242.19 seconds
+2026-12-29 14:15:30,785 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 14:15:30,870 | INFO | services.pipeline | Speaker Assignment completed in 0.08 seconds
+2026-12-29 14:15:30,870 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 14:15:31,019 | INFO | services.pipeline | Transcript Processing completed in 0.15 seconds
+2026-12-29 14:15:31,019 | INFO | services.pipeline | Meeting processing completed in 504.85 seconds
+2026-12-29 14:15:31,198 | INFO | services.mom_email | MoM generation started
+2026-12-29 14:15:31,198 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 14:15:31,198 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 14:15:31,198 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 14:15:38,914 | INFO | services.mom_email | MoM generated successfully in 7.72 seconds
+2026-12-29 14:23:34,579 | INFO | utils.filehandler | Saved temporary recording for meeting 87b85cb81b1a4b089446e54e19c829f1
+2026-12-29 14:23:34,581 | INFO | services.pipeline | Audio Loading started
+2026-12-29 14:23:34,638 | INFO | services.audio_processing | Audio file validation successful
+2026-12-29 14:23:34,638 | INFO | services.audio_processing | Loading meeting audio...
+2026-12-29 14:23:35,095 | INFO | services.audio_processing | Audio loaded successfully. Duration: 1043.36 seconds
+2026-12-29 14:23:35,098 | INFO | services.pipeline | Audio Loading completed in 0.46 seconds
+2026-12-29 14:23:35,098 | INFO | services.pipeline | Waiting for models
+2026-12-29 14:23:35,098 | INFO | services.pipeline | Speech Recognition started
+2026-12-29 14:23:35,098 | INFO | services.model_loader | Loading transcription model...
+2026-12-29 14:23:38,538 | INFO | services.model_loader | Transcription model loaded successfully
+2026-12-29 14:25:27,783 | INFO | services.pipeline | Speech Recognition completed in 112.68 seconds
+2026-12-29 14:25:27,785 | INFO | services.pipeline | Word Alignment started
+2026-12-29 14:25:27,785 | INFO | services.model_loader | Loading alignment model...
+2026-12-29 14:25:29,009 | INFO | services.model_loader | Alignment model loaded successfully
+2026-12-29 14:28:12,831 | INFO | services.pipeline | Word Alignment completed in 165.05 seconds
+2026-12-29 14:28:12,831 | INFO | services.pipeline | Speaker Diarization started
+2026-12-29 14:28:12,831 | INFO | services.model_loader | Loading diarization model...
+2026-12-29 14:28:13,662 | INFO | services.model_loader | Diarization model loaded successfully
+2026-12-29 14:32:26,889 | INFO | services.pipeline | Speaker Diarization completed in 254.06 seconds
+2026-12-29 14:32:26,889 | INFO | services.pipeline | Speaker Assignment started
+2026-12-29 14:32:26,932 | INFO | services.pipeline | Speaker Assignment completed in 0.04 seconds
+2026-12-29 14:32:26,934 | INFO | services.pipeline | Transcript Processing started
+2026-12-29 14:32:27,022 | INFO | services.pipeline | Transcript Processing completed in 0.09 seconds
+2026-12-29 14:32:27,022 | INFO | services.pipeline | Meeting processing completed in 532.45 seconds
+2026-12-29 14:32:27,095 | INFO | services.mom_email | MoM generation started
+2026-12-29 14:32:27,095 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 14:32:27,095 | INFO | services.mom_email | Transcript validation successful
+2026-12-29 14:32:27,095 | INFO | services.mom_email | Generating MoM using gemini-3.5-flash-lite
+2026-12-29 14:32:32,027 | INFO | services.mom_email | MoM generated successfully in 4.93 seconds
