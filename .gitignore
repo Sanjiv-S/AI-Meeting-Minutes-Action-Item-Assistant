@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+.venv/
+
+*.exe
+*.zip
+*.wget.bat
